@@ -6,7 +6,7 @@ Models: IDM baseline, Base-LSTM, IDM-LSTM (adds IDM_prediction as a feature).
 
 Run:
 
-python 1_speed_prediction.py
+python speed_prediction.py
 
 
 Data: data240918_part1_highway.csv (skip first 5 rows). Needed columns include Time, Speed1, Speed2, IVS1, ....
@@ -27,7 +27,7 @@ Models: Base-LSTM, IDM-LSTM (adds IDM_pred_disp_E/N; IDM used as a simulation ba
 
 Run:
 
-python 2_trajectory_prediction.py
+python trajectory_prediction.py
 
 
 Data: Same CSV; derives relative_E/N, displacement components, and dt.
